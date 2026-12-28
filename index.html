@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic website of Anwesha Panda, PhD Researcher in Optics and Photonics.">
+  <title>Anwesha Panda | Academic Website</title>
+
+  <style>
+    :root {
+      --navy: #17365d;
+      --blue: #315b83;
+      --text: #303b49;
+      --muted: #697586;
+      --background: #ffffff;
+      --light: #f4f7fa;
+      --border: #e4e9ef;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background: var(--background);
+      line-height: 1.75;
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1050px;
+      width: 90%;
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: white;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav {
+      min-height: 70px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 23px;
+      list-style: none;
+      font-size: 14px;
+    }
+
+    .nav-links a {
+      color: var(--text);
+    }
+
+    .hero {
+      padding: 100px 0 85px;
+      background: var(--light);
+    }
+
+    .hero h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(38px, 6vw, 58px);
+      color: var(--navy);
+      font-weight: 500;
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .designation {
+      color: var(--blue);
+      font-size: 19px;
+      margin-bottom: 24px;
+    }
+
+    .hero p {
+      max-width: 720px;
+      color: #4d5968;
+      font-size: 16px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 22px;
+      border-radius: 4px;
+      border: 1px solid var(--navy);
+      font-size: 14px;
+    }
+
+    .btn-primary {
+      background: var(--navy);
+      color: white;
+    }
+
+    .btn-secondary {
+      color: var(--navy);
+    }
+
+    section {
+      padding: 75px 0;
+      scroll-margin-top: 75px;
+    }
+
+    section h2 {
+      font-family: Georgia, serif;
+      font-size: 30px;
+      font-weight: 500;
+      color: var(--navy);
+      margin-bottom: 25px;
+    }
+
+    .intro {
+      max-width: 780px;
+    }
+
+    .research-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .research-card {
+      padding: 25px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: white;
+    }
+
+    .research-card h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 10px;
+    }
+
+    .research-card p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .interest-note {
+      margin-top: 25px;
+      padding: 20px;
+      background: var(--light);
+      border-left: 3px solid var(--blue);
+    }
+
+    .publication-box {
+      padding: 25px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+
+    .publication-box p {
+      color: var(--muted);
+    }
+
+    .timeline {
+      border-left: 2px solid var(--border);
+      padding-left: 25px;
+    }
+
+    .timeline-item {
+      margin-bottom: 25px;
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -32px;
+      top: 10px;
+      width: 11px;
+      height: 11px;
+      background: var(--blue);
+      border-radius: 50%;
+    }
+
+    .timeline-item h3 {
+      color: var(--navy);
+      font-size: 16px;
+    }
+
+    .year {
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .contact {
+      background: var(--light);
+    }
+
+    .contact p {
+      margin-bottom: 10px;
+    }
+
+    footer {
+      padding: 25px 0;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        flex-direction: column;
+        padding: 15px 0;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .hero {
+        padding: 65px 0;
+      }
+
+      .research-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#home">Anwesha Panda</a>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="hero" id="home">
+    <div class="container">
+      <h1>Anwesha Panda</h1>
+
+      <div class="designation">
+        PhD Researcher in Optics and Photonics
+      </div>
+
+      <p>
+        Welcome to my academic website. I am a researcher working
+        in experimental optics, with interests in structured light,
+        orbital angular momentum, spin–orbit interactions and
+        optical phenomena. My research explores the fundamental
+        properties and applications of light.
+      </p>
+
+      <div class="buttons">
+        <a class="btn btn-primary" href="#research">
+          Explore My Research
+        </a>
+
+        <a class="btn btn-secondary" href="#contact">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <h2>About Me</h2>
+
+      <div class="intro">
+        <p>
+          I am a PhD researcher in optics and photonics, interested
+          in understanding the fundamental behaviour of structured
+          optical fields and their interactions with matter.
+        </p>
+
+        <p style="margin-top: 15px;">
+          My doctoral research involves experimental and theoretical
+          investigations of orbital angular momentum of light,
+          spin-dependent optical phenomena, optical Hall effects
+          and symmetry-broken optical structures.
+        </p>
+
+        <p style="margin-top: 15px;">
+          Beyond my current research, I have a strong interest in
+          fundamental physics, particularly gravity, black holes
+          and the intersection of quantum mechanics and gravity.
+          I hope to explore these directions in my future research.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="research" style="background: var(--light);">
+    <div class="container">
+      <h2>Research Interests</h2>
+
+      <div class="research-grid">
+
+        <div class="research-card">
+          <h3>Orbital Angular Momentum of Light</h3>
+          <p>
+            Investigation of optical vortices, structured light
+            fields and orbital angular momentum-dependent
+            optical phenomena.
+          </p>
+        </div>
+
+        <div class="research-card">
+          <h3>Spin–Orbit Interactions of Light</h3>
+          <p>
+            Exploring the coupling between spin and orbital
+            angular momentum and polarization-dependent
+            optical responses.
+          </p>
+        </div>
+
+        <div class="research-card">
+          <h3>Optical Hall Effects and Metasurfaces</h3>
+          <p>
+            Theoretical and experimental studies of optical
+            Hall effects, symmetry-broken structures and
+            structured optical fields.
+          </p>
+        </div>
+
+        <div class="research-card">
+          <h3>Structured Light in Complex Media</h3>
+          <p>
+            Investigating the propagation and behaviour of
+            structured optical modes in disordered and
+            anisotropic media.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="interest-note">
+        <strong>Future Research Interests</strong>
+        <p>
+          Quantum physics, gravitation, black holes and
+          the interface between quantum theory and gravity.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="container">
+      <h2>Publications</h2>
+
+      <div class="publication-box">
+        <p>
+          My research publications and preprints will be
+          listed here, including links to journal articles,
+          DOI records and preprints.
+        </p>
+        <p style="margin-top: 12px;">
+          Please check back for updates.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements" style="background: var(--light);">
+    <div class="container">
+      <h2>Achievements & Conferences</h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <span class="year">2025</span>
+          <h3>Vikram Sarabhai Best Poster Award</h3>
+          <p>
+            Awarded at SCOPOSIS 2025, Physical Research
+            Laboratory, Ahmedabad.
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <span class="year">2026</span>
+          <h3>SPIE Photonics Europe</h3>
+          <p>
+            Presented research on spin-polarization-dependent
+            orbital angular momentum Hall effects in
+            symmetry-broken non-vortex structures, Strasbourg,
+            France.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact</h2>
+
+      <p>
+        I welcome academic discussions, research collaborations
+        and opportunities to connect with fellow researchers.
+      </p>
+
+      <p>
+        <strong>Email:</strong>
+        Add your professional academic email here.
+      </p>
+
+      <p>
+        <strong>Google Scholar:</strong>
+        Add your profile link here.
+      </p>
+
+      <p>
+        <strong>ORCID:</strong>
+        Add your ORCID profile link here.
+      </p>
+
+      <p>
+        <strong>LinkedIn:</strong>
+        Add your LinkedIn profile link here.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    © 2026 Anwesha Panda. All rights reserved.
+    <br>
+    Academic Website | Optics and Photonics
+  </div>
+</footer>
+
+</body>
+</html>
